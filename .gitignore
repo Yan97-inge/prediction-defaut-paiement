@@ -1,0 +1,29 @@
+# History files
+.Rhistory
+.Rapp.history
+
+# Session Data files
+.RData
+.Ruserdata
+
+# RStudio files
+.Rproj.user/
+.Rproj
+
+# Data and cache
+.DS_Store
+*.csv
+*.RData
+*.rds
+*.Rproj
+.cache/
+__pycache__/
+
+# Output folders
+results/
+outputs/
+figures/
+
+# OS files
+Thumbs.db
+desktop.ini
