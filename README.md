@@ -49,30 +49,6 @@ Variable cible :
 
 ---
 
-## 📁 Organisation du dépôt
-```
-prediction-defaut-paiement/
-│
-├── data/
-│   ├── Data_Projet.csv
-│   ├── Data_Projet_New.csv
-│   └── README.md
-│
-├── src/
-│   ├── modele_classification.R
-│   └── utils.R
-│
-├── results/
-│   ├── predictions.csv
-│   ├── confusion_matrix.png
-│   └── performance_metrics.txt
-│
-├── notebooks/
-│   └── exploration.Rmd
-│
-├── LICENSE
-├── .gitignore
-└── README.md
 ```
 
 ---
